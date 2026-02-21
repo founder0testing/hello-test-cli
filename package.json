@@ -1,0 +1,15 @@
+{
+  "name": "hello-test",
+  "version": "1.0.0",
+  "description": "A minimal CLI tool that prints 'Hello, World!'",
+  "main": "index.js",
+  "bin": {
+    "hello-test": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["cli", "hello-world", "test"],
+  "author": "",
+  "license": "MIT"
+}
